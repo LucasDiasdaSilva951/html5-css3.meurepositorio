@@ -1,37 +1,51 @@
 @charset "UTF-8";
 
-main {
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+div {
+    width: 100vw;
+    height: 100vh;
     display: grid;
-    grid-template: repeat(4, 50px) / repeat(3, 130px);
+    grid-template: 40px 50px 1fr 40px / 1fr 150px;
     justify-content: center;
-    gap: 15px;
+    gap: 5px;
     transition: all 0.4s;
 }
-section {
-    background-color: goldenrod;
+
+header, nav, main, aside, footer {          
     text-align: center;
-    border: 3px solid black;
+    border: 1px solid black;
+    padding: 10px;
 }
 
-section#topo {
+header#topo {
     grid-area: 1 / 1 / -6 / 4;
+    background-color: blue;
+    padding: 25px;
 }
 
-section#menu {
+nav#menu {
     grid-area: 2 / 1 / -5 / 4;
+    background-color: yellow;
 }
 
-section#principal {
-    grid-area: 2 / 1 / -2 / 3;
+main#principal {
+    grid-area: 2 / 1 / 4 / 2;
+    background-color: red;
 }
 
-section#secundário {
-    grid-area: 2 / 3 / -2 / 4;
+aside#secundário {
+    grid-area: 2 / 2 / -2 / 4;
+    background-color: aqua;
 }
 
-
-section#rodapé {
+footer#rodapé {
     grid-area: 4 / 1 / -1 / 4;
+    background-color: chocolate;
 }
 
 @media (min-width: 820px) {
