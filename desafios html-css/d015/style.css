@@ -2,7 +2,7 @@
 
 main {
     display: grid;
-    grid-template: repeat(4, 100px) / repeat(3, 130px);
+    grid-template: repeat(4, 50px) / repeat(3, 130px);
     justify-content: center;
     gap: 15px;
     transition: all 0.4s;
