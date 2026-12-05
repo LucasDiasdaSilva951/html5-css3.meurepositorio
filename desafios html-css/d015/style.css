@@ -22,30 +22,29 @@ header, nav, main, aside, footer {
     padding: 10px;
 }
 
+div > header, nav, main, aside, footer {
+    background-color: grey;
+}
+
 header#topo {
     grid-area: 1 / 1 / -6 / 4;
-    background-color: blue;
     padding: 25px;
 }
 
 nav#menu {
     grid-area: 2 / 1 / -5 / 4;
-    background-color: yellow;
 }
 
 main#principal {
     grid-area: 2 / 1 / 4 / 2;
-    background-color: red;
 }
 
 aside#secundário {
     grid-area: 2 / 2 / -2 / 4;
-    background-color: aqua;
 }
 
 footer#rodapé {
     grid-area: 4 / 1 / -1 / 4;
-    background-color: chocolate;
 }
 
 @media (min-width: 820px) {
