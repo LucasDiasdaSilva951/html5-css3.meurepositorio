@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+main {
+    display: grid;
+    grid-template: repeat(4, 100px) / repeat(3, 130px);
+    justify-content: center;
+    gap: 15px;
+    transition: all 0.4s;
+}
+section {
+    background-color: goldenrod;
+    text-align: center;
+    border: 3px solid black;
+}
+
+section#topo {
+    grid-area: 1 / 1 / -6 / 4;
+}
+
+section#menu {
+    grid-area: 2 / 1 / -5 / 4;
+}
+
+section#principal {
+    grid-area: 2 / 1 / -2 / 3;
+}
+
+section#secundário {
+    grid-area: 2 / 3 / -2 / 4;
+}
+
+
+section#rodapé {
+    grid-area: 4 / 1 / -1 / 4;
+}
+
+@media (min-width: 820px) {
+    main {
+        transition: all 0.4s;
+        grid-template: repeat(4, 200px) / repeat(3, 250px);
+    }
+}
