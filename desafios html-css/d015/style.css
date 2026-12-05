@@ -22,7 +22,7 @@ header, nav, main, aside, footer {
     padding: 10px;
 }
 
-div > header, nav, main, aside, footer {
+div > * {
     background-color: grey;
 }
 
